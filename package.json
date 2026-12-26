@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  },
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "test": "node --env-file=.env --test tests/api.test.js"
+  }
+}

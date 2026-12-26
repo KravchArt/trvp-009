@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Склад • Заказы</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong
+          ><svg
+            viewBox="0 0 32 32"
+            width="32"
+            fill="none"
+            stroke="#74afff"
+            stroke-width="2.5"
+          >
+            <path
+              d="M16 2 29 9v14l-13 7L3 23V9zM3 9l13 7 13-7M16 16v14M10 5l13 7v6"
+            /></svg
+          >Склад</strong
+        >
+        <button id="orders">Заказы</button><button id="stock">Остатки</button
+        ><span>Кабинет сотрудника</span>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <div><small>Рабочая дата</small><b id="date"></b></div>
+        <button id="advance">Следующий день →</button>
+      </section>
+      <div class="row">
+        <h1 id="title"></h1>
+        <button class="primary" id="create">＋ Новый заказ</button>
+      </div>
+      <div id="content">Загрузка…</div>
+    </main>
+    <dialog>
+      <form>
+        <div class="row">
+          <h2></h2>
+          <button type="button" id="close" aria-label="Закрыть">×</button>
+        </div>
+        <div id="fields"></div>
+        <p role="alert"></p>
+        <footer>
+          <button type="button" id="cancel">Отмена</button
+          ><button class="primary" id="save">Сохранить</button>
+        </footer>
+      </form>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
